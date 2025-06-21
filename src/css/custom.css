@@ -1,0 +1,63 @@
+/* src/css/custom.css */
+
+/* Importar una fuente profesional y moderna como Inter */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+
+/*
+  Definimos variables de color para todo el sitio.
+  Inspirado en la paleta de Sui, pero con nuestro toque.
+*/
+:root {
+  --ifm-font-family-base: 'Inter', sans-serif;
+  
+  /* Paleta de Colores Primarios (Azul/Púrpura) */
+  --ifm-color-primary: #2563eb;         /* Un azul vibrante y moderno */
+  --ifm-color-primary-dark: #1d4ed8;
+  --ifm-color-primary-darker: #1e40af;
+  --ifm-color-primary-darkest: #1e3a8a;
+  --ifm-color-primary-light: #3b82f6;
+  --ifm-color-primary-lighter: #60a5fa;
+  --ifm-color-primary-lightest: #93c5fd;
+
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* Forcer el tema oscuro por defecto para una estética "developer-first".
+  Docusaurus agrega el atributo data-theme="dark" al tag <html>
+*/
+html[data-theme='dark'] {
+  --ifm-color-primary: #60a5fa;         /* Un azul más claro para contraste en oscuro */
+  --ifm-color-primary-dark: #3b82f6;
+  --ifm-color-primary-darker: #2563eb;
+  --ifm-color-primary-darkest: #1d4ed8;
+  --ifm-color-primary-light: #93c5fd;
+  --ifm-color-primary-lighter: #bfdbfe;
+  --ifm-color-primary-lightest: #dbeafe;
+
+  /* Fondo oscuro profundo */
+  --ifm-background-color: #0f172a; /* Azul noche / Casi negro */
+  --ifm-background-surface-color: #1e293b; /* Un poco más claro para cards */
+  
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Estilo del Hero Banner en la página de inicio */
+.hero.hero--primary {
+  /* Un gradiente sutil y elegante */
+  background: linear-gradient(120deg, #1e3a8a, #3b82f6);
+  color: white;
+}
+
+/* Mejorar los botones */
+.button.button--secondary:not(.button--outline) {
+  background-color: #fff;
+  color: #1d4ed8;
+  font-weight: 700;
+  transition: transform 0.2s ease-out;
+}
+
+.button.button--secondary:not(.button--outline):hover {
+  background-color: #f1f5f9;
+  transform: scale(1.05);
+}

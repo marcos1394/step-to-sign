@@ -1,0 +1,20 @@
+/* src/components/HomepageFeatures/styles.module.css */
+.features {
+  display: flex;
+  align-items: center;
+  padding: 4rem 0; /* Aumentamos el padding para más espacio visual */
+  width: 100%;
+}
+
+.featureIcon {
+  /* En lugar de height/width, el tamaño se controla desde el componente. */
+  /* El color lo tomará de la variable --ifm-color-primary que definimos en custom.css */
+  color: var(--ifm-color-primary);
+  margin-bottom: 1.5rem;
+  filter: drop-shadow(0 0 15px rgba(59, 130, 246, 0.4)); /* Glow effect */
+  transition: transform 0.3s ease-in-out;
+}
+
+.features .col:hover .featureIcon {
+    transform: scale(1.15) rotate(5deg); /* Le damos un efecto más dinámico */
+}
